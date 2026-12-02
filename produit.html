@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DIYHome - Détails du produit</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+
+            <div class="logo">
+                <span class="logo-emoji">🔨</span>
+
+                <div class="logo-text">
+                    <span class="logo-name">DIYHome</span>
+                    <span class="logo-subtitle">Bricolage</span>
+                </div>
+            </div>
+
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="index.html#about" class="nav-link">À propos</a></li>
+                    <li><a href="produits.html" class="nav-link active">Produits</a></li>
+                    <li><a href="panier.html" class="nav-link">Panier</a></li>
+                    <li><a href="commande.html" class="nav-link">Commande</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- DETAILS DU PRODUIT -->
+    <main>
+
+        <section class="product-details">
+            <div class="container">
+
+                <h2 class="section-title">Détails du produit</h2>
+
+                <div class="product-detail-content">
+
+                    <!-- IMAGE -->
+                    <div class="detail-image">
+                        <img id="productImage"
+                             src="images/produit1.jpg"
+                             alt="Perceuse-visseuse 18V">
+                    </div>
+
+
+                    <!-- INFORMATIONS -->
+                    <div class="detail-info">
+
+                        <span class="product-badge" id="productCategory">Menuiserie</span>
+
+                        <h1 id="productName">Perceuse-visseuse 18V</h1>
+
+                        <p class="detail-price" id="productPrice">89,99 €</p>
+
+                        <p class="detail-description" id="productDescription">
+                            Découvrez notre perceuse-visseuse 18V,
+                            idéale pour vos travaux de bricolage.
+                            Elle permet de percer et visser facilement
+                            différents matériaux.
+                        </p>
+
+                        <h3>Caractéristiques :</h3>
+
+                        <ul id="productFeatures">
+                            <li>Puissance : 18V</li>
+                            <li>Batterie rechargeable</li>
+                            <li>Design ergonomique</li>
+                            <li>Utilisation facile</li>
+                            <li>Idéale pour le bricolage</li>
+                        </ul>
+
+                        <div class="quantity">
+                            <label for="quantity"><strong>Quantité :</strong></label>
+                            <input type="number" id="quantity"
+                                   value="1" min="1" max="10">
+                        </div>
+
+                        <div class="detail-buttons">
+
+                            <button class="btn btn-primary"
+                                    id="addToCartBtn">
+                                Ajouter au panier
+                            </button>
+
+                            <a href="produits.html" class="btn btn-back">
+                                Retour aux produits
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p class="footer-text">
+                © 2026 DIYHome - Tous droits réservés
+            </p>
+        </div>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
